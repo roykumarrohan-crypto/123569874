@@ -1,8 +1,0 @@
-# Cosmic ki baddie V2 (Project Nova) — Bot-Hosting.net Production Dependencies
-# Compatible with Python 3.11 - 3.14 (discord.py 2.7.1 auto-installs audioop-lts on 3.13+)
-discord.py[voice]==2.7.1
-aiosqlite==0.20.0
-python-dotenv==1.2.4
-httpx==0.27.2
-yt-dlp
-imageio-ffmpeg
